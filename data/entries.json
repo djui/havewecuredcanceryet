@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-11-christmas-market-cancelled-after-ai-ads-showed-a-win",
+    "date": "2026-11-22",
+    "title": "Christmas market cancelled after AI ads showed a winter wonderland",
+    "who": "Kernow Christmas Market (Rowlands Attractions), Cornwall",
+    "tag": "ai",
+    "what": "AI-generated images advertised a festive hall. Visitors found a bare warehouse at Pool Market Hall, and organisers cancelled vendor bookings and promised refunds after about a weekend. The organisers said they regretted using the AI images.",
+    "quip": "The AI promised tinsel. The warehouse supplied a warehouse.",
+    "sources": [
+      {
+        "publisher": "Yahoo Lifestyle",
+        "title": "Christmas Market Canceled After AI-Generated Ads That Looked Nothing Like Real Event Led to 'Scam' Allegations",
+        "url": "https://www.yahoo.com/lifestyle/articles/christmas-market-canceled-ai-generated-001500308.html"
+      },
+      {
+        "publisher": "GB News",
+        "title": "Christmas market slammed for 'false advertising' after AI-imagery looks nothing like real deal",
+        "url": "https://www.gbnews.com/news/christmas-market-kernow-cornwall-slammed-false-advertising-ai-imagery"
+      }
+    ],
+    "added": "2026-11-28"
+  },
+  {
     "id": "2026-10-wabi-valued-at-1-25b-as-a-mini-app-personal-agent",
     "date": "2026-10-29",
     "title": "Wabi valued at $1.25B as a mini-app 'personal agent'",
