@@ -159,6 +159,28 @@
     "added": "2026-10-17"
   },
   {
+    "id": "2026-09-ai-designed-sweets-at-japanese-convenience-stores",
+    "date": "2026-09-29",
+    "title": "AI-designed sweets at Japanese convenience stores",
+    "who": "Lawson (and FamilyMart)",
+    "tag": "ai",
+    "what": "Lawson began selling three AI-designed products on September 29 at about 4,700 stores in Tokyo and nearby. They include a pickle-flavored tart. FamilyMart is also using AI for new product ideas.",
+    "quip": "The model was asked for a dessert and suggested a pickle. Cancer was not on the brief.",
+    "sources": [
+      {
+        "publisher": "TechXplore (AFP)",
+        "title": "Pickle-flavored tart? AI inspires Japan's convenience stores",
+        "url": "https://techxplore.com/news/2026-09-pickle-flavored-tart-ai-japan.html"
+      },
+      {
+        "publisher": "Engoo Daily News",
+        "title": "Japan's Convenience Stores Launch AI-Designed Sweets",
+        "url": "https://engoo.com/app/daily-news/article/japans-convenience-stores-launch-ai-designed-sweets/V6wmgLKbEfGXm3PXnAbEpg"
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
     "id": "2026-09-muse-charm-keychain-ai-companion",
     "date": "2026-09-24",
     "title": "Muse Charm keychain AI companion",
