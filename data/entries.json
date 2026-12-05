@@ -187,6 +187,23 @@
     "added": "2026-10-18"
   },
   {
+    "id": "2026-09-pet-diary-and-virtual-pet-nanny-for-cat-tags",
+    "date": "2026-09-09",
+    "title": "Pet Diary and Virtual Pet Nanny for cat tags",
+    "who": "SATELLAI",
+    "tag": "ai",
+    "what": "At IFA 2026 SATELLAI announced new AI features for its Cat Tag: Pet Personality Portraits, Pet Diary (turns activity data into a narrative of the pet's day) and Virtual Pet Nanny.",
+    "quip": "The cat's diary is now written by a model. The cat remains unavailable for comment.",
+    "sources": [
+      {
+        "publisher": "PR Newswire (SATELLAI)",
+        "title": "SATELLAI Unveils Next Generation of AI-Powered Pet Intelligence at IFA 2026",
+        "url": "https://www.prnewswire.com/news-releases/satellai-unveils-next-generation-of-ai-powered-pet-intelligence-at-ifa-2026-302871269.html"
+      }
+    ],
+    "added": "2026-12-05"
+  },
+  {
     "id": "2026-09-dyson-camerajet",
     "date": "2026-09-01",
     "title": "CameraJet toothbrush",
@@ -550,6 +567,28 @@
     "added": "2026-10-17"
   },
   {
+    "id": "2026-01-aura-an-ai-companion-robot-for-pets",
+    "date": "2026-01-09",
+    "title": "Aura, an AI companion robot for pets",
+    "who": "Tuya Smart",
+    "tag": "ai",
+    "what": "Tuya unveiled Aura at CES 2026, a pet companion robot that uses generative AI to interact with cats and dogs, interpret their emotional state from behavior and sound, and send emotional reports to owners' phones.",
+    "quip": "A robot to keep the dog company so the dog's owner can stay at the office.",
+    "sources": [
+      {
+        "publisher": "Tuya Smart",
+        "title": "Tuya Smart Launches Aura, an AI Companion Robot Designed for Pets",
+        "url": "https://www.tuya.com/news-details/tuya-smart-launches-aura-an-ai-companion-robot-designed-for-pets-Kf9m2gpnsxudc"
+      },
+      {
+        "publisher": "eWeek",
+        "title": "AI Robot Brings Emotional Care to Pets at CES 2026",
+        "url": "https://www.eweek.com/news/ai-robot-emotional-care-pets/"
+      }
+    ],
+    "added": "2026-12-05"
+  },
+  {
     "id": "2026-01-smart-nugget-ice-maker-pro-with-ai-noiseguard",
     "date": "2026-01-08",
     "title": "Smart Nugget Ice Maker Pro with AI NoiseGuard",
@@ -566,6 +605,23 @@
       }
     ],
     "added": "2026-10-22"
+  },
+  {
+    "id": "2026-01-sweekar-a-physically-growing-ai-pocket-pet",
+    "date": "2026-01-06",
+    "title": "Sweekar, a physically growing AI pocket pet",
+    "who": "Takway AI",
+    "tag": "ai",
+    "what": "Takway AI unveiled Sweekar at CES 2026, billed as an emotionally intelligent, physically growing AI pet, a robotic take on classic pet-raising games. Crowdfunding and 2026 delivery were planned.",
+    "quip": "The Tamagotchi returns, now with a language model and a growth spurt.",
+    "sources": [
+      {
+        "publisher": "PR Newswire (Takway AI)",
+        "title": "Takway AI Unveils the World's First Physically Growing AI Pocket Pet Sweekar at CES 2026",
+        "url": "https://www.prnewswire.com/news-releases/takway-ai-unveils-the-worlds-first-physically-growing-ai-pocket-pet-sweekar-at-ces-2026-302653806.html"
+      }
+    ],
+    "added": "2026-12-05"
   },
   {
     "id": "razer-project-ava",
