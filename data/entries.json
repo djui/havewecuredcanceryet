@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-11-seoria-a-k-pop-girl-group-with-no-humans-in-it",
+    "date": "2026-11-24",
+    "title": "Seoria, a K-pop girl group with no humans in it",
+    "who": "Jiro (Dropshot AI)",
+    "tag": "ai",
+    "what": "Jiro presented Seoria, a four-member girl group whose faces, voices and performances are AI-generated. It reportedly took about four months and 20 people, as a showcase for the company's Dropshot AI platform.",
+    "quip": "Four months of engineering to produce pop stars who need neither sleep nor an audition. Cancer is still unscheduled.",
+    "sources": [
+      {
+        "publisher": "The Korea Herald",
+        "title": "After virtual idols, could fully AI-generated stars be K-pop's next frontier?",
+        "url": "https://www.koreaherald.com/article/10947685"
+      },
+      {
+        "publisher": "TechRound",
+        "title": "Are Virtual Pop Stars The Future Of The Music Industry?",
+        "url": "https://techround.co.uk/tech/are-virtual-pop-stars-the-future-of-the-music-industry/"
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
     "id": "2026-10-wabi-valued-at-1-25b-as-a-mini-app-personal-agent",
     "date": "2026-10-29",
     "title": "Wabi valued at $1.25B as a mini-app 'personal agent'",
@@ -321,6 +343,28 @@
       }
     ],
     "added": "2026-10-17"
+  },
+  {
+    "id": "2026-06-pocket-an-app-for-prompting-your-own-minigames",
+    "date": "2026-06-29",
+    "title": "Pocket, an app for prompting your own minigames",
+    "who": "Meta",
+    "tag": "ai",
+    "what": "Meta quietly launched Pocket, an experimental app that turns text prompts into shareable interactive minigames. It opened to all US users in August. It is one of at least a dozen new Meta apps announced in a year.",
+    "quip": "One of a dozen new apps in a year. The prompt box is doing a lot of work.",
+    "sources": [
+      {
+        "publisher": "TechCrunch",
+        "title": "Meta quietly launches vibe-coded gaming app Pocket",
+        "url": "https://techcrunch.com/2026/07/02/meta-quietly-launches-vibe-coded-gaming-app-pocket/"
+      },
+      {
+        "publisher": "Social Media Today",
+        "title": "Meta announces twelfth new app of 2026",
+        "url": "https://www.socialmediatoday.com/news/meta-announces-twelfth-new-app-of-2026/876094/"
+      }
+    ],
+    "added": "2026-12-06"
   },
   {
     "id": "2026-05-pettichat-pet-translator",
