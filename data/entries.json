@@ -323,6 +323,23 @@
     "added": "2026-10-17"
   },
   {
+    "id": "2026-06-humanoid-robot-dance-crew-on-america-s-got-talent",
+    "date": "2026-06-05",
+    "title": "Humanoid robot dance crew on America's Got Talent",
+    "who": "Unitree",
+    "tag": "ai",
+    "what": "Unitree humanoid robots performed as a dance crew on America's Got Talent, which Interesting Engineering reports boosted US interest in Chinese robotics.",
+    "quip": "Humanoids have learned choreography. Tumours remain unimpressed by choreography.",
+    "sources": [
+      {
+        "publisher": "Interesting Engineering",
+        "title": "Humanoid robot dance crew capture spotlight on America's Got Talent",
+        "url": "https://interestingengineering.com/ai-robotics/humanoid-robot-dance-crew"
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
     "id": "2026-05-pettichat-pet-translator",
     "date": "2026-05-27",
     "title": "PettiChat pet translator collar",
