@@ -437,6 +437,23 @@
     "added": "2026-10-17"
   },
   {
+    "id": "2026-03-fruit-love-island-an-ai-generated-dating-show-starri",
+    "date": "2026-03-13",
+    "title": "Fruit Love Island, an AI-generated dating show starring fruit",
+    "who": "@ai.cinema021 (anonymous TikTok creator)",
+    "tag": "ai",
+    "what": "A vertical AI-generated microdrama in which anthropomorphised fruits compete on a dating reality show. It reportedly passed 300 million views and 3 million followers in nine days; the creator halted new episodes on March 28.",
+    "quip": "300 million views for fruit in a villa. Peak attention, allocated.",
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Fruit Love Island",
+        "url": "https://en.wikipedia.org/wiki/Fruit_Love_Island"
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
     "id": "ai-com-super-bowl",
     "date": "2026-02-08",
     "title": "AI.com Super Bowl launch",
@@ -503,6 +520,23 @@
       }
     ],
     "added": "2026-11-01"
+  },
+  {
+    "id": "2026-01-on-this-day-1776-an-ai-generated-history-series",
+    "date": "2026-01-29",
+    "title": "On This Day… 1776, an AI-generated history series",
+    "who": "Primordial Soup (Darren Aronofsky) with Google DeepMind and TIME",
+    "tag": "ai",
+    "what": "A series dramatising the American Revolution, with visuals largely made by Google AI tools. Episodes post on YouTube on each event's anniversary through 2026 and drew heavy criticism from viewers and artists.",
+    "quip": "A 250th-anniversary history lesson, rendered by a model that has never met a colonist.",
+    "sources": [
+      {
+        "publisher": "Newsweek",
+        "title": "Darren Aronofsky Faces Intense Backlash Over New AI-Generated Series",
+        "url": "https://www.newsweek.com/darren-aronofsky-backlash-ai-generated-series-11453177"
+      }
+    ],
+    "added": "2026-12-10"
   },
   {
     "id": "moltbook",
