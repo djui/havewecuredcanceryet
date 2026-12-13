@@ -159,6 +159,23 @@
     "added": "2026-10-17"
   },
   {
+    "id": "2026-09-sonicare-diamondclean-9900-prestige-now-with-ai",
+    "date": "2026-09-28",
+    "title": "Sonicare DiamondClean 9900 Prestige, now with AI",
+    "who": "Philips",
+    "tag": "ai",
+    "what": "Philips updated its smart toothbrush line with AI models that switch brush modes by brushing style and tooth sensitivity. It maps the mouth in 12 segments and has a screen. Gizmodo calls AI toothbrushes a full market now.",
+    "quip": "Brushing teeth: solved for millennia, now with a neural network and a display.",
+    "sources": [
+      {
+        "publisher": "Gizmodo",
+        "title": "When Can We Exit the AI Toothbrush Era?",
+        "url": "https://gizmodo.com/ai-toothbrushes-2000818160"
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
     "id": "2026-09-muse-charm-keychain-ai-companion",
     "date": "2026-09-24",
     "title": "Muse Charm keychain AI companion",
