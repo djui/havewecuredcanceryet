@@ -1,5 +1,28 @@
 [
   {
+    "id": "2026-12-perfect-an-infinite-scroll-of-ai-video-made-for-each",
+    "date": "2026-12-08",
+    "title": "Perfect, an infinite scroll of AI video made for each viewer",
+    "who": "Perfect",
+    "tag": "ai",
+    "what": "A 61-day-old San Francisco startup launched 'Intelligent Media', a feed that generates short videos in real time for each viewer. It announced a $70M seed round led by Index Ventures, with Sequoia and the OpenAI Fund.",
+    "quip": "The video you watch next doesn't exist yet. Neither, so far, does a reason for it.",
+    "cost": "$70M seed round",
+    "sources": [
+      {
+        "publisher": "OfficeChai",
+        "title": "61-Day-Old Startup Perfect Raises $70 Million Seed From Sequoia And OpenAI Fund To Generate Videos In Real Time For Each Viewer",
+        "url": "https://officechai.com/startups/61-day-old-startup-perfect-raises-70-million-seed-from-sequoia-and-openai-fund-to-generate-videos-in-real-time-for-each-viewer/"
+      },
+      {
+        "publisher": "Particle News",
+        "title": "Perfect Unveils Intelligent Media, an AI-Generated Infinite Video Scroll",
+        "url": "https://particle.news/story/perfect-unveils-intelligent-media-an-aigenerated-infinite-video-scroll"
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
     "id": "2026-10-wabi-valued-at-1-25b-as-a-mini-app-personal-agent",
     "date": "2026-10-29",
     "title": "Wabi valued at $1.25B as a mini-app 'personal agent'",
@@ -321,6 +344,28 @@
       }
     ],
     "added": "2026-10-17"
+  },
+  {
+    "id": "2026-06-artlist-tv-a-streaming-service-of-ai-generated-shows",
+    "date": "2026-06-01",
+    "title": "Artlist TV, a streaming service of AI-generated shows",
+    "who": "Artlist",
+    "tag": "ai",
+    "what": "Artlist launched Artlist TV, a streaming channel populated largely by AI-generated series and films made with its own tools. Launch titles included the comedy 'Terrible People'; some filmmakers said they hoped it would fail.",
+    "quip": "A streaming service for people who felt there was too much content and too few humans making it.",
+    "sources": [
+      {
+        "publisher": "PetaPixel",
+        "title": "A Streaming Service Made Up Entirely of AI-Generated Shows is About to Launch",
+        "url": "https://petapixel.com/2026/05/27/a-streaming-service-made-up-entirely-of-ai-generated-shows-is-about-to-launch/"
+      },
+      {
+        "publisher": "Yahoo Tech",
+        "title": "There's a new AI-only streaming service launching next week, but filmmakers say they 'hope this fails miserably'",
+        "url": "https://tech.yahoo.com/streaming/articles/theres-ai-only-streaming-launching-113042277.html"
+      }
+    ],
+    "added": "2026-12-14"
   },
   {
     "id": "2026-05-pettichat-pet-translator",
