@@ -323,6 +323,28 @@
     "added": "2026-10-17"
   },
   {
+    "id": "2026-05-humanoid-robots-walk-the-runway-in-matching-outfits",
+    "date": "2026-05-28",
+    "title": "Humanoid robots walk the runway in matching outfits",
+    "who": "Galaxy Corporation",
+    "tag": "ai",
+    "what": "Galaxy Corporation held the 'Mach33: Physical AI Fashion Show' in Seoul, pairing human models with humanoid robots in matching outfits. The company said it hopes to launch the clothes as a MACH 33 brand by year-end.",
+    "quip": "Robots need clothes, the CEO said. Oncology wards need other things.",
+    "sources": [
+      {
+        "publisher": "Gulf News (AFP)",
+        "title": "'Robots need clothes': humanoids hit catwalk in Seoul",
+        "url": "https://gulfnews.com/lifestyle/fashion/robots-need-clothes-humanoids-hit-catwalk-in-seoul-2-1.500556584"
+      },
+      {
+        "publisher": "Bangkok Post (AFP)",
+        "title": "'Robots need clothes': humanoids hit catwalk in Seoul",
+        "url": "https://www.bangkokpost.com/life/arts-and-entertainment/3262770/robots-need-clothes-humanoids-hit-catwalk-in-seoul"
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
     "id": "2026-05-pettichat-pet-translator",
     "date": "2026-05-27",
     "title": "PettiChat pet translator collar",
